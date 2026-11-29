@@ -3,146 +3,196 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Fabryka Paznokci Lublin</title>
-<meta name="description" content="Fabryka Paznokci w Lublinie — manicure hybrydowy, przedłużanie żelem i nail art.">
-<meta name="theme-color" content="#2B1B24">
+<title>GOATFADEZ Barber Shop Puławy</title>
+
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{--cream:#FBF4EE;--ink:#2B1B24;--berry:#B3265B;--blush:#F6DCD6;--lilac:#E7DDF3;--sand:#F1E4D3;--muted:#6B5560}
 *{box-sizing:border-box}
+body{margin:0}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--cream);color:var(--ink);font-family:'Inter',Arial,sans-serif;line-height:1.55;overflow-x:clip}
 a{color:inherit;text-decoration:none}
-h1,h2,h3,p{margin:0}
+button,a{font-family:inherit}
 .s{font-family:'Playfair Display',Georgia,serif;font-weight:700;line-height:1.08}
-.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
-.lbl{font-size:12px;font-weight:600;letter-spacing:.2em;text-transform:uppercase}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:14px 32px;border-radius:999px;font-weight:600;transition:transform .2s}
-.btn:hover{transform:translateY(-3px)}
-.btn:focus-visible,a:focus-visible{outline:3px solid #F2A7C0;outline-offset:4px}
-.b1{background:var(--berry);color:#fff}
-.b2{border:2px solid var(--ink)}
-.skip-link{position:absolute;left:-9999px;top:8px;background:#fff;color:var(--ink);padding:10px 16px;border-radius:999px;z-index:100}
-.skip-link:focus{left:16px}
-.navwrap{position:sticky;top:12px;z-index:20;margin-top:12px}
-nav{background:var(--ink);color:var(--cream);border-radius:999px;padding:8px 8px 8px 26px;display:flex;align-items:center;justify-content:space-between;gap:12px}
-nav .logo{font-size:20px;font-style:italic}
-nav .links{display:flex;align-items:center;gap:6px}
-nav .links a{padding:10px 16px;min-height:44px;display:inline-flex;align-items:center;font-size:15px}
-nav .links a.cta{background:var(--berry);color:#fff;border-radius:999px;font-weight:600}
-.hero{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:clamp(32px,5vw,64px);align-items:center;padding:clamp(40px,6vw,80px) 0 clamp(56px,8vw,100px)}
-.hero h1{font-size:clamp(44px,7vw,88px)}
-.hero h1 em{color:var(--berry)}
-.panel{background:var(--blush);border-radius:48px;padding:clamp(24px,4vw,48px) clamp(16px,3vw,40px);display:flex;align-items:flex-end;justify-content:center;gap:clamp(8px,1.6vw,16px);min-height:340px}
-.nail{width:clamp(40px,8vw,72px);border-radius:999px 999px 18px 18px;position:relative;box-shadow:inset -6px 0 0 rgba(0,0,0,.07)}
-.nail::after{content:"";position:absolute;top:10%;left:18%;width:22%;height:36%;border-radius:999px;background:rgba(255,255,255,.55)}
-.band{background:var(--berry);color:#fff;overflow:hidden;padding:18px 0}
-.mq{display:flex;width:max-content;animation:mq 32s linear infinite;font-size:clamp(24px,3.2vw,38px);font-style:italic}
-.mq span{white-space:nowrap;padding-right:36px}
+.lbl{font-size:12px;font-weight:600;letter-spacing:.22em;text-transform:uppercase}
+a.gold,button.gold{transition:transform .2s,opacity .2s}
+a.gold:hover{transform:translateY(-3px);opacity:.9}
+a.out{transition:background .2s,color .2s}
+a.out:hover{background:#C9A24B;color:#0A0A0A}
+a.row{transition:background .2s,padding .2s}
+a.row:hover{background:#141414;padding-left:16px;padding-right:16px}
+button.chip{
+  appearance:none;
+  cursor:pointer;
+  font:inherit;
+  background:#0A0A0A;
+  color:#F3EEE2;
+  border-color:#3A362C;
+  transition:border-color .2s,background-color .2s,color .2s
+}
+button.chip:not(.selected):hover{
+  background:#0A0A0A;
+  color:#F3EEE2;
+  border-color:#C9A24B !important
+}
+button.chip.selected,button.chip.selected:hover{
+  background:#C9A24B !important;
+  color:#0A0A0A !important;
+  border-color:#C9A24B !important;
+  font-weight:600 !important
+}
+.mq{display:flex;width:max-content;animation:mq 34s linear infinite}
 @keyframes mq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
-section.pad{padding:clamp(56px,8vw,110px) 0}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
-.card{border-radius:32px;padding:30px;min-height:280px;display:flex;flex-direction:column;justify-content:space-between;gap:24px;transition:transform .25s}
-.card:hover{transform:translateY(-6px)}
-.card .n{font-size:15px;font-weight:600;color:var(--berry)}
-.card h3{font-size:28px;margin:10px 0 8px}
-.card p{color:var(--muted);font-size:15px}
-.price{font-size:26px}
-.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
-.tile{aspect-ratio:1;border-radius:28px;display:flex;align-items:flex-end;justify-content:center;padding-bottom:18%}
-.contact{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:16px}
-.info{background:var(--ink);color:var(--cream);border-radius:36px;padding:clamp(28px,5vw,48px)}
-.row{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid rgba(251,244,238,.25)}
-.map{border:0;width:100%;min-height:360px;height:100%;border-radius:36px}
-.huge{overflow:hidden;white-space:nowrap;text-align:center;font-size:clamp(40px,11vw,160px);font-style:italic;color:var(--blush);line-height:1;padding-top:32px}
 @media (prefers-reduced-motion:reduce){.mq{animation:none}}
-@media (max-width:600px){
- nav{padding-left:18px}
- nav .logo{font-size:17px}
- nav .links a.cta{padding:10px 14px}
- .wrap{padding-left:16px;padding-right:16px}
- .hero h1{font-size:43px}
- .btn{width:100%}
- .panel{min-height:260px;border-radius:36px}
- .nail{width:clamp(34px,14vw,72px)}
- .row{font-size:14px}
+@media (max-width:700px){.hide-sm{display:none !important}}
+@media (max-width:700px){
+  nav{padding:10px 16px !important}
+  nav>a.s{font-size:18px !important;letter-spacing:.08em !important}
+  nav>div:last-child>a.out{font-size:12px !important;padding:10px 14px !important}
+  .booking-grid{grid-template-columns:1fr !important}
+  .contact-grid{grid-template-columns:1fr !important}
+  .contact-grid>div{border-left:0 !important;border-top:1px solid rgba(201,162,75,.35);padding:24px 0 !important}
+  .contact-grid>div:first-child{border-top:0}
 }
 </style>
+
 </head>
 <body>
-<a class="skip-link" href="#main">Przejdź do treści</a>
-<div id="top" class="navwrap"><div class="wrap">
-<nav aria-label="Główna nawigacja">
-<a class="s logo" href="#top">Fabryka Paznokci</a>
-<div class="links">
-<a href="#uslugi">Usługi</a>
-<a href="#galeria">Galeria</a>
-<a href="#kontakt">Kontakt</a>
-<a class="cta" href="tel:+48535199199">Zadzwoń</a>
+
+<div id="top" style="background:#0A0A0A;color:#F3EEE2;font-family:'Inter',Arial,sans-serif;line-height:1.55;overflow-x:clip">
+<div style="background:#C9A24B;color:#0A0A0A;font-size:13px;font-weight:600;text-align:center;padding:10px 16px">Wersja demo: ceny, godziny i adres to przykładowe dane do uzupełnienia</div>
+<header style="position:sticky;top:0;z-index:20;background:#0A0A0A;border-bottom:1px solid rgba(201,162,75,.35)">
+<nav style="max-width:1240px;margin:0 auto;padding:14px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px">
+<div class="hide-sm" style="display:flex;gap:8px;flex:1">
+<a href="#uslugi" class="lbl" style="padding:12px 14px">Usługi</a>
+<a href="#dlaczego" class="lbl" style="padding:12px 14px">O nas</a>
+<a href="#kontakt" class="lbl" style="padding:12px 14px">Kontakt</a>
+</div>
+<a href="#top" class="s" style="font-size:24px;letter-spacing:.14em;color:#C9A24B">GOATFADEZ</a>
+<div style="display:flex;justify-content:flex-end;flex:1">
+<a class="out" href="#rezerwacja" style="border:1px solid #C9A24B;border-radius:999px;padding:10px 22px;min-height:44px;box-sizing:border-box;display:inline-flex;align-items:center;font-size:14px;font-weight:600">Umów wizytę</a>
 </div>
 </nav>
-</div></div>
-<main id="main">
-<div class="wrap hero">
+</header>
+<section style="max-width:1240px;margin:0 auto;padding:clamp(48px,7vw,100px) 24px 0">
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:clamp(40px,6vw,80px);align-items:center">
 <div>
-<p class="lbl" style="color:var(--berry);margin-bottom:22px">Studio paznokci · Lublin</p>
-<h1 class="s">Paznokcie, które <em>robią wrażenie.</em></h1>
-<p style="max-width:440px;margin:26px 0 34px;font-size:18px;color:var(--muted)">Manicure hybrydowy, przedłużanie żelem i nail art w spokojnej, eleganckiej atmosferze. Umów wizytę telefonicznie.</p>
+<p class="lbl" style="margin:0 0 24px;color:#C9A24B">Barber shop · Puławy</p>
+<h1 class="s" style="margin:0;font-size:clamp(44px,7vw,92px)">Twój fade.<br/><em style="color:#C9A24B">Nasza precyzja.</em></h1>
+<p style="max-width:460px;margin:28px 0 36px;font-size:18px;color:#A8A090">Strzyżenie, fade i pielęgnacja brody w spokojnym, męskim wnętrzu. Wybierz usługę i zarezerwuj termin w kilka sekund.</p>
 <div style="display:flex;flex-wrap:wrap;gap:12px">
-<a class="btn b1" href="tel:+48535199199">Zadzwoń i umów wizytę</a>
-<a class="btn b2" href="#uslugi">Zobacz usługi</a>
+<a class="gold" href="#rezerwacja" style="background:#C9A24B;color:#0A0A0A;border-radius:999px;font-weight:600;padding:16px 36px;min-height:56px;box-sizing:border-box;display:inline-flex;align-items:center">Umów wizytę</a>
+<a class="out" href="#uslugi" style="border:1px solid #C9A24B;border-radius:999px;font-weight:600;padding:16px 36px;min-height:56px;box-sizing:border-box;display:inline-flex;align-items:center">Zobacz cennik</a>
 </div>
 </div>
-<div class="panel" aria-hidden="true">
-<div class="nail" style="height:150px;background:#B3265B"></div>
-<div class="nail" style="height:210px;background:#F2A7C0"></div>
-<div class="nail" style="height:250px;background:#CDB4E8"></div>
-<div class="nail" style="height:220px;background:#F1E4D3"></div>
-<div class="nail" style="height:170px;background:#E7757F"></div>
+<div style="justify-self:center;width:min(100%,360px);aspect-ratio:3/4;border:1px solid #C9A24B;border-radius:999px 999px 28px 28px;padding:14px;box-sizing:border-box">
+<div style="width:100%;height:100%;border-radius:999px 999px 18px 18px;border:1px solid rgba(201,162,75,.35);background:repeating-linear-gradient(-45deg,#171717 0 18px,#0E0E0E 18px 36px);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;box-sizing:border-box">
+<span class="s" style="font-size:96px;color:#C9A24B">GF</span>
+<span class="lbl" style="color:#A8A090">Puławy · Barber Shop</span>
 </div>
 </div>
-<div class="band"><div class="mq s"><span>Manicure hybrydowy · Przedłużanie żelem · Nail art · Stylizacja ·</span><span aria-hidden="true">Manicure hybrydowy · Przedłużanie żelem · Nail art · Stylizacja ·</span></div></div>
-<section id="uslugi" class="pad"><div class="wrap">
-<p class="lbl" style="color:var(--berry);margin-bottom:16px">Cennik</p>
-<h2 class="s" style="font-size:clamp(36px,5.5vw,68px);margin-bottom:36px">Wybierz swój styl</h2>
-<div class="grid">
-<a class="card" style="background:var(--blush)" href="tel:+48535199199"><div><p class="n">01</p><h3 class="s">Manicure hybrydowy</h3><p>Trwały kolor i lśniący efekt na kilka tygodni.</p></div><p class="s price">Zapytaj o cenę</p></a>
-<a class="card" style="background:var(--lilac)" href="tel:+48535199199"><div><p class="n">02</p><h3 class="s">Przedłużanie żelem</h3><p>Dopasowany kształt i długość, którą wybierzesz.</p></div><p class="s price">Zapytaj o cenę</p></a>
-<a class="card" style="background:var(--sand)" href="tel:+48535199199"><div><p class="n">03</p><h3 class="s">Nail art</h3><p>Wzory, zdobienia i kolory według Twojej inspiracji.</p></div><p class="s price">Zapytaj o cenę</p></a>
-<a class="card" style="background:#fff" href="tel:+48535199199"><div><p class="n">04</p><h3 class="s">Zdejmowanie i regeneracja</h3><p>Bezpieczne zdjęcie stylizacji i pielęgnacja płytki.</p></div><p class="s price">Zapytaj o cenę</p></a>
 </div>
-</div></section>
-<section id="galeria" class="pad" style="padding-top:0"><div class="wrap">
-<h2 class="s" style="font-size:clamp(32px,5vw,60px);margin-bottom:12px">Galeria prac</h2>
-<p style="color:var(--muted);margin-bottom:28px">Inspiracje kolorystyczne i stylizacje, które możesz wybrać na wizytę.</p>
-<div class="gal" aria-hidden="true">
-<div class="tile" style="background:var(--blush)"><div class="nail" style="width:44px;height:92px;background:#B3265B"></div></div>
-<div class="tile" style="background:var(--lilac)"><div class="nail" style="width:44px;height:92px;background:#F2A7C0"></div></div>
-<div class="tile" style="background:var(--sand)"><div class="nail" style="width:44px;height:92px;background:#CDB4E8"></div></div>
-<div class="tile" style="background:var(--blush)"><div class="nail" style="width:44px;height:92px;background:#E7757F"></div></div>
-<div class="tile" style="background:var(--lilac)"><div class="nail" style="width:44px;height:92px;background:#B3265B"></div></div>
-<div class="tile" style="background:var(--sand)"><div class="nail" style="width:44px;height:92px;background:#F2A7C0"></div></div>
+<div style="margin-top:clamp(48px,7vw,96px);display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));border-top:1px solid rgba(201,162,75,.35)">
+<div style="padding:24px 24px 24px 0"><p class="lbl" style="margin:0 0 6px;color:#C9A24B">I</p><p class="s" style="margin:0;font-size:22px">Precyzyjny fade</p></div>
+<div style="padding:24px;border-left:1px solid rgba(201,162,75,.35)"><p class="lbl" style="margin:0 0 6px;color:#C9A24B">II</p><p class="s" style="margin:0;font-size:22px">Pielęgnacja brody</p></div>
+<div style="padding:24px;border-left:1px solid rgba(201,162,75,.35)"><p class="lbl" style="margin:0 0 6px;color:#C9A24B">III</p><p class="s" style="margin:0;font-size:22px">Rezerwacja online</p></div>
 </div>
-</div></section>
-<section id="kontakt" class="pad" style="padding-top:0"><div class="wrap">
-<div class="contact">
-<div class="info">
-<h2 class="s" style="font-size:34px;margin-bottom:18px">Godziny otwarcia</h2>
-<div class="row"><span>Poniedziałek – piątek</span><span>10:00 – 18:00</span></div>
-<div class="row"><span>Sobota</span><span>9:00 – 15:00</span></div>
-<div class="row"><span>Niedziela</span><span>nieczynne</span></div>
-<h2 class="s" style="font-size:34px;margin:32px 0 14px">Kontakt</h2>
-<p style="margin-bottom:6px">Altanowa 6, 20-819 Lublin</p>
-<p style="margin-bottom:6px"><a href="tel:+48535199199" style="text-decoration:underline">+48 535 199 199</a></p>
-<p style="margin-bottom:28px"><a href="https://instagram.com/fabrykapaznokcilublin" target="_blank" rel="noopener noreferrer" style="text-decoration:underline">Instagram: @fabrykapaznokcilublin</a></p>
-<a class="btn b1" href="tel:+48535199199">Zadzwoń i umów wizytę</a>
+</section>
+<div style="margin-top:clamp(48px,7vw,96px);border-top:1px solid rgba(201,162,75,.35);border-bottom:1px solid rgba(201,162,75,.35);overflow:hidden;padding:20px 0">
+<div class="mq s" style="font-size:clamp(24px,3.4vw,40px);font-style:italic;color:#C9A24B">
+<span style="white-space:nowrap;padding-right:40px">Skin fade · Taper · Line up · Broda · Stylizacja ·</span>
+<span style="white-space:nowrap;padding-right:40px" aria-hidden="true">Skin fade · Taper · Line up · Broda · Stylizacja ·</span>
 </div>
-<iframe class="map" title="Mapa dojazdu do Fabryki Paznokci" loading="lazy" src="https://www.google.com/maps?q=Altanowa+6,+20-819+Lublin&amp;output=embed"></iframe>
 </div>
-</div></section>
-<div class="huge s" aria-hidden="true">Fabryka Paznokci</div>
-</main>
-<footer style="text-align:center;padding:24px;font-size:13px;color:var(--muted)">© <span id="year"></span> Fabryka Paznokci Lublin</footer>
-<script>document.getElementById('year').textContent=new Date().getFullYear()</script>
+<section id="uslugi" style="max-width:1240px;margin:0 auto;padding:clamp(64px,9vw,120px) 24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:clamp(32px,6vw,80px)">
+<div>
+<p class="lbl" style="margin:0 0 20px;color:#C9A24B">Menu</p>
+<h2 class="s" style="margin:0 0 20px;font-size:clamp(38px,5.5vw,68px)">Usługi i cennik</h2>
+<p style="margin:0;max-width:340px;color:#A8A090">Ceny przykładowe. Uzupełnij je prawdziwymi, zanim pokażesz stronę klientowi.</p>
+</div>
+<div style="border-bottom:1px solid rgba(201,162,75,.35)">
+<a class="row" href="#rezerwacja" style="display:flex;align-items:flex-end;gap:12px;padding:26px 0;border-top:1px solid rgba(201,162,75,.35)">
+<span><span class="s" style="display:block;font-size:28px">Skin fade</span><span style="display:block;font-size:14px;color:#A8A090">Płynne przejścia, czyste krawędzie.</span></span>
+<span style="flex:1;min-width:16px;border-bottom:1px dotted rgba(201,162,75,.6);margin-bottom:8px"></span>
+<span class="s" style="font-size:28px;color:#C9A24B">XX zł</span>
+</a>
+<a class="row" href="#rezerwacja" style="display:flex;align-items:flex-end;gap:12px;padding:26px 0;border-top:1px solid rgba(201,162,75,.35)">
+<span><span class="s" style="display:block;font-size:28px">Strzyżenie męskie</span><span style="display:block;font-size:14px;color:#A8A090">Klasyczne cięcie dopasowane do głowy.</span></span>
+<span style="flex:1;min-width:16px;border-bottom:1px dotted rgba(201,162,75,.6);margin-bottom:8px"></span>
+<span class="s" style="font-size:28px;color:#C9A24B">XX zł</span>
+</a>
+<a class="row" href="#rezerwacja" style="display:flex;align-items:flex-end;gap:12px;padding:26px 0;border-top:1px solid rgba(201,162,75,.35)">
+<span><span class="s" style="display:block;font-size:28px">Broda</span><span style="display:block;font-size:14px;color:#A8A090">Modelowanie i konturowanie.</span></span>
+<span style="flex:1;min-width:16px;border-bottom:1px dotted rgba(201,162,75,.6);margin-bottom:8px"></span>
+<span class="s" style="font-size:28px;color:#C9A24B">XX zł</span>
+</a>
+<a class="row" href="#rezerwacja" style="display:flex;align-items:flex-end;gap:12px;padding:26px 0;border-top:1px solid rgba(201,162,75,.35)">
+<span><span class="s" style="display:block;font-size:28px">Combo: włosy + broda</span><span style="display:block;font-size:14px;color:#A8A090">Pełny zestaw w jednej wizycie.</span></span>
+<span style="flex:1;min-width:16px;border-bottom:1px dotted rgba(201,162,75,.6);margin-bottom:8px"></span>
+<span class="s" style="font-size:28px;color:#C9A24B">XX zł</span>
+</a>
+</div>
+</section>
+<section id="dlaczego" style="max-width:1240px;margin:0 auto;padding:0 24px clamp(64px,9vw,120px)">
+<h2 class="s" style="margin:0 0 40px;font-size:clamp(34px,5vw,60px);text-align:center">Dlaczego <em style="color:#C9A24B">GOATFADEZ</em></h2>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px">
+<div style="border:1px solid rgba(201,162,75,.35);background:#101010;padding:36px 28px"><p class="s" style="margin:0 0 20px;font-size:48px;color:#C9A24B">I</p><h3 class="s" style="margin:0 0 10px;font-size:24px">Precyzja w detalu</h3><p style="margin:0;color:#A8A090">Każda linia i każde przejście wykonane z uwagą.</p></div>
+<div style="border:1px solid rgba(201,162,75,.35);background:#101010;padding:36px 28px"><p class="s" style="margin:0 0 20px;font-size:48px;color:#C9A24B">II</p><h3 class="s" style="margin:0 0 10px;font-size:24px">Spokojna atmosfera</h3><p style="margin:0;color:#A8A090">Męskie wnętrze, w którym możesz po prostu odpocząć.</p></div>
+<div style="border:1px solid rgba(201,162,75,.35);background:#101010;padding:36px 28px"><p class="s" style="margin:0 0 20px;font-size:48px;color:#C9A24B">III</p><h3 class="s" style="margin:0 0 10px;font-size:24px">Rezerwacja bez dzwonienia</h3><p style="margin:0;color:#A8A090">Wybierz termin online i przyjdź na gotowe.</p></div>
+</div>
+</section>
+<section id="rezerwacja" style="border-top:1px solid rgba(201,162,75,.35);border-bottom:1px solid rgba(201,162,75,.35);background:#0E0E0E">
+<div style="max-width:1240px;margin:0 auto;padding:clamp(64px,9vw,120px) 24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:clamp(40px,6vw,80px);align-items:center">
+<div>
+<p class="lbl" style="margin:0 0 20px;color:#C9A24B">Rezerwacja</p>
+<h2 class="s" style="margin:0 0 20px;font-size:clamp(40px,6vw,76px)">Zarezerwuj <em style="color:#C9A24B">swój fotel.</em></h2>
+<p style="margin:0;max-width:420px;font-size:18px;color:#A8A090">Wybierz usługę i godzinę. Resztą zajmiemy się my.</p>
+</div>
+<div style="border:1px solid #C9A24B;background:#0A0A0A;padding:clamp(24px,4vw,40px)">
+<p class="lbl" style="margin:0 0 12px;color:#A8A090">1. Usługa</p>
+<div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px">
+<button type="button" class="chip selected" data-service="Skin fade" aria-pressed="true" style="border:1px solid #C9A24B;border-radius:999px;padding:8px 18px;min-height:44px">Skin fade</button>
+<button type="button" class="chip" data-service="Strzyżenie" aria-pressed="false" style="border:1px solid #3A362C;border-radius:999px;padding:8px 18px;min-height:44px">Strzyżenie</button>
+<button type="button" class="chip" data-service="Broda" aria-pressed="false" style="border:1px solid #3A362C;border-radius:999px;padding:8px 18px;min-height:44px">Broda</button>
+<button type="button" class="chip" data-service="Combo" aria-pressed="false" style="border:1px solid #3A362C;border-radius:999px;padding:8px 18px;min-height:44px">Combo</button>
+</div>
+<p class="lbl" style="margin:0 0 12px;color:#A8A090">2. Godzina</p>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(76px,1fr));gap:8px;margin-bottom:28px">
+<button type="button" class="chip" data-time="10:00" aria-pressed="false" style="border:1px solid #3A362C;padding:10px;min-height:44px;text-align:center">10:00</button>
+<button type="button" class="chip selected" data-time="11:30" aria-pressed="true" style="border:1px solid #C9A24B;padding:10px;min-height:44px;text-align:center">11:30</button>
+<button type="button" class="chip" data-time="13:00" aria-pressed="false" style="border:1px solid #3A362C;padding:10px;min-height:44px;text-align:center">13:00</button>
+<button type="button" class="chip" data-time="15:30" aria-pressed="false" style="border:1px solid #3A362C;padding:10px;min-height:44px;text-align:center">15:30</button>
+</div>
+<a id="confirm-booking" class="gold" href="https://booksy.com/pl-pl/344185_goatfadez-barber-shop-pulawy_barber-shop_7887_pulawy#ba_s=seo" target="_blank" rel="noopener noreferrer" style="background:#C9A24B;color:#0A0A0A;border-radius:999px;font-weight:600;padding:15px 24px;min-height:52px;width:100%;display:flex;align-items:center;justify-content:center">Sprawdź godziny w Booksy</a>
+</div>
+</div>
+</section>
+<section id="kontakt" style="max-width:1240px;margin:0 auto;padding:clamp(64px,9vw,110px) 24px clamp(32px,5vw,64px);display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))">
+<div style="padding:0 24px 24px 0"><p class="lbl" style="margin:0 0 16px;color:#C9A24B">Godziny</p><p style="margin:0 0 6px">Poniedziałek – piątek: <span style="color:#A8A090">[godziny]</span></p><p style="margin:0 0 6px">Sobota: <span style="color:#A8A090">[godziny]</span></p><p style="margin:0">Niedziela: <span style="color:#A8A090">[godziny]</span></p></div>
+<div style="padding:0 24px 24px;border-left:1px solid rgba(201,162,75,.35)"><p class="lbl" style="margin:0 0 16px;color:#C9A24B">Adres</p><p class="s" style="margin:0 0 6px;font-size:22px">[ulica i numer]</p><p style="margin:0;color:#A8A090">Puławy</p></div>
+<div style="padding:0 0 24px 24px;border-left:1px solid rgba(201,162,75,.35)"><p class="lbl" style="margin:0 0 16px;color:#C9A24B">Kontakt</p><p style="margin:0 0 6px">Telefon: <span style="color:#A8A090">[numer telefonu]</span></p><p style="margin:0">Instagram: <span style="color:#A8A090">@[nazwa konta]</span></p></div>
+</section>
+<div class="s" aria-hidden="true" style="overflow:hidden;white-space:nowrap;text-align:center;font-size:clamp(44px,13vw,190px);letter-spacing:.04em;color:transparent;-webkit-text-stroke:1px rgba(201,162,75,.45);padding-top:24px">GOATFADEZ</div>
+<footer style="text-align:center;padding:24px;font-size:13px;color:#A8A090">© GOATFADEZ Barber Shop Puławy · wersja demo</footer>
+</div>
+
+<script>
+const serviceButtons = document.querySelectorAll('[data-service]');
+const timeButtons = document.querySelectorAll('[data-time]');
+
+function selectOne(buttons, selected) {
+  buttons.forEach((button) => {
+    const isSelected = button === selected;
+    button.classList.toggle('selected', isSelected);
+    button.setAttribute('aria-pressed', String(isSelected));
+  });
+}
+
+serviceButtons.forEach((button) => {
+  button.addEventListener('click', () => selectOne(serviceButtons, button));
+});
+timeButtons.forEach((button) => {
+  button.addEventListener('click', () => selectOne(timeButtons, button));
+});
+</script>
 </body>
 </html>
